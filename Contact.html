@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NYOTE TECHNICAL — Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo">NYOTE TECHNICAL</a>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="product.html">Product</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="content">
+      <h1>Contact NYOTE TECHNICAL</h1>
+      <p>
+        We’d love to learn more about your goals and explore how our team can help. Whether you’re planning a cloud migration, building a new application, or improving your DevOps practices, NYOTE TECHNICAL provides structured guidance and hands-on implementation. We prioritize clear communication, realistic timelines, and measurable outcomes. Reach out to start a conversation and we’ll respond promptly with next steps and a tailored approach that fits your context.
+      </p>
+
+      <div class="contact-details">
+        <p><strong>Email:</strong> info@nyotetechnical.com</p>
+        <p><strong>Phone:</strong> +254 758 621 202</p>
+        <p><strong>Location:</strong> Nairobi, Kenya</p>
+      </div>
+
+      <h2>Send us a message</h2>
+      <form id="contactForm" class="form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your project" required></textarea>
+          <small class="error" id="messageError"></small>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+        <p class="form-note">We respect your privacy and will only use your information to respond to your inquiry.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> NYOTE TECHNICAL. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
